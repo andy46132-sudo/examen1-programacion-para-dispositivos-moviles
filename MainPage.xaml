@@ -26,6 +26,13 @@
                 HeightRequest="30"
                 WidthRequest="200"
                 HorizontalOptions="Fill" />
+            <Button
+    x:Name="ClientesBtn"
+    Text="Ir a clientes"
+    Clicked="OnClickedClientes"
+    HeightRequest="30"
+    WidthRequest="200"
+    HorizontalOptions="Fill" />
         </VerticalStackLayout>
     </ScrollView>
 

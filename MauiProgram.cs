@@ -23,13 +23,13 @@ namespace CRUDMaui
 #if ANDROID
                 server = "10.0.2.2"; // Emulador
 #else
-            server = "FRANCO";   // Windows
+            server = "DESKTOP-LL74P6B";   // Windows
 #endif
 
             builder.Services.AddDbContext<appContext>(options =>
                 options.UseSqlServer(
                     $"Server={server};Database=MauiDB;" +
-                    "User Id=efranco29;Password=Hon12azx;" +
+                    "User Id=user_p;Password=1234;" +
                     "TrustServerCertificate=True;"
                 )
             );
@@ -37,6 +37,8 @@ namespace CRUDMaui
             builder.Services.AddSingleton<App>();
             builder.Services.AddTransient<ProductosPage>();
             builder.Services.AddTransient<EditProductPage>();
+            builder.Services.AddTransient<ClientesPage>();
+            builder.Services.AddTransient<EditClientePage>();
             builder.Services.AddTransient<MainPage>();
 
 #if DEBUG

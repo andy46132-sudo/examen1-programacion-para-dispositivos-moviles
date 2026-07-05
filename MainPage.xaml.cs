@@ -17,5 +17,11 @@ namespace CRUDMaui
             var page = App.Services.GetService<ProductosPage>();
             await Navigation.PushAsync(page);
         }
+
+        private async void OnClickedClientes(object? sender, EventArgs e)
+        {
+            var page = App.Services.GetService<ClientesPage>();
+            await Navigation.PushAsync(page);
+        }
     }
 }

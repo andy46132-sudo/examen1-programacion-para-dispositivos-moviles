@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CRUDMaui.View.ClientesPage"
+             Title="Clientes">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <Label Text="Clientes" FontSize="28" FontAttributes="Bold"/>
+            <Button Text="Agg Cliente" Clicked="OnAddCliente"/>
+
+            <Grid ColumnDefinitions="*,*,*,*,*,Auto" BackgroundColor="Purple">
+                <Label Text="Nombre" Grid.Column="0" TextColor="White" Padding="5"/>
+                <Label Text="Email" Grid.Column="1" TextColor="White" Padding="5"/>
+                <Label Text="Teléfono" Grid.Column="2" TextColor="White" Padding="5"/>
+                <Label Text="Estado" Grid.Column="3" TextColor="White" Padding="5"/>
+                <Label Text="Eliminar" Grid.Column="5" TextColor="White" Padding="5"/>
+            </Grid>
+
+            <CollectionView x:Name="ClientesCollection">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid ColumnDefinitions="*,*,*,*,*,Auto" Padding="0,5">
+                            <Label Text="{Binding Nombre}" Grid.Column="0"/>
+                            <Label Text="{Binding Email}" Grid.Column="1"/>
+                            <Label Text="{Binding Telefono}" Grid.Column="2"/>
+                            <Label Text="{Binding Estado}" Grid.Column="3"/>
+                            <Button Text="Editar" Grid.Column="4" Clicked="OnEditCliente" CommandParameter="{Binding .}"/>
+                            <Button Text="X" Grid.Column="5" Clicked="OnDeleteCliente" CommandParameter="{Binding .}"/>
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="CRUDMaui" mvid="b5e8f5a4bf254b4b810722ebdd5d61d6">
+  <java-to-managed>
+    <entry java-name="crc64304ba9a3aed5a18d/MainActivity" managed-name="CRUDMaui.MainActivity, CRUDMaui" managed-type-token-id="33554442" />
+    <entry java-name="crc64304ba9a3aed5a18d/MainApplication" managed-name="CRUDMaui.MainApplication, CRUDMaui" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64304ba9a3aed5a18d/MainActivity" managed-name="CRUDMaui.MainActivity, CRUDMaui" managed-type-token-id="33554442" />
+    <entry java-name="crc64304ba9a3aed5a18d/MainApplication" managed-name="CRUDMaui.MainApplication, CRUDMaui" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>

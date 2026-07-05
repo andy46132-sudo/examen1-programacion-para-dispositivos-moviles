@@ -14,8 +14,8 @@ namespace CRUDMaui.Data
         {
             var optionsBuilder = new DbContextOptionsBuilder<appContext>();
             optionsBuilder.UseSqlServer(
-                "Server=FRANCO;Database=MauiDB;" +
-                "User Id=efranco29;Password=Hon12azx;" +
+                "Server=DESKTOP-LL74P6B;Database=MauiDB;" +
+                "User Id=user_p;Password=1234;" +
                 "TrustServerCertificate=True;"
             );
 

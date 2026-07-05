@@ -4,18 +4,6 @@
         <name>CRUDMaui</name>
     </assembly>
     <members>
-        <member name="T:CRUDMaui.Migrations.InitialCreate">
-            <inheritdoc />
-        </member>
-        <member name="M:CRUDMaui.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
-            <inheritdoc />
-        </member>
-        <member name="M:CRUDMaui.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
-            <inheritdoc />
-        </member>
-        <member name="M:CRUDMaui.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
-            <inheritdoc />
-        </member>
         <member name="T:CRUDMaui.Resource">
             <summary>
             Android Resource Designer class.

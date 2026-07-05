@@ -16,6 +16,7 @@ namespace CRUDMaui.Data
             : base(options) { }
 
         public DbSet<Producto> productos { get; set; }
+        public DbSet<Cliente> Clientes { get; set; }
 
     }
 }
